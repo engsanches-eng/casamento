@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vanessa &amp; Glauber — 09.01.2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;1,300&family=Barlow+Condensed:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b2b2a;
+    --ink-soft:#4a5f5c;
+    --paper:#eae5db;
+    --paper-2:#e0d9cb;
+    --brass:#a9743f;
+    --brass-dark:#8d5f33;
+    --line:#c3bbaa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+
+  body{
+    min-height:100vh;
+    background:radial-gradient(130% 100% at 50% 0%, var(--paper) 0%, var(--paper-2) 100%);
+    color:var(--ink);
+    font-family:'Barlow Condensed',sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px 24px;
+  }
+
+  .wrap{
+    width:min(480px,100%);
+    text-align:center;
+    position:relative;
+    padding:64px 32px;
+  }
+  /* moldura fina dupla, igual ao save the date */
+  .wrap::before{
+    content:"";position:absolute;inset:0;
+    border:1px solid var(--line);
+    pointer-events:none;
+  }
+  .wrap::after{
+    content:"";position:absolute;inset:6px;
+    border:1px solid rgba(195,187,170,.45);
+    pointer-events:none;
+  }
+
+  .eyebrow{
+    font-size:12px;
+    letter-spacing:.6em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    padding-left:.6em;
+  }
+
+  .names{
+    margin:28px 0 26px;
+    font-family:'Cormorant',serif;
+    font-weight:300;
+    line-height:1.03;
+  }
+  .names .n{
+    display:block;
+    font-size:clamp(40px,9vw,54px);
+  }
+  .amp{
+    display:block;
+    font-style:italic;
+    font-size:clamp(24px,5.5vw,30px);
+    color:var(--brass);
+    margin:4px 0;
+  }
+
+  .date{
+    display:inline-flex;
+    align-items:stretch;
+    margin-bottom:8px;
+  }
+  .date .seg{padding:0 18px}
+  .date .seg + .seg{border-left:1px solid var(--line)}
+  .date .num{
+    display:block;
+    font-family:'Cormorant',serif;
+    font-size:clamp(30px,7vw,40px);
+    line-height:1;
+  }
+  .date .lab{
+    display:block;
+    margin-top:7px;
+    font-size:10px;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    padding-left:.32em;
+  }
+
+  .rule{
+    width:56px;height:1px;
+    background:var(--brass);
+    opacity:.8;
+    margin:30px auto 34px;
+  }
+
+  /* botões */
+  .actions{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .btn{
+    display:block;
+    padding:17px 22px;
+    font-family:'Barlow Condensed',sans-serif;
+    font-size:14px;
+    font-weight:500;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    text-decoration:none;
+    padding-left:calc(22px + .28em);
+    border:1px solid var(--brass);
+    transition:background .25s ease, color .25s ease, transform .12s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+
+  /* principal — sólido */
+  .btn.primary{
+    background:var(--brass);
+    color:var(--paper);
+  }
+  .btn.primary:hover{
+    background:var(--brass-dark);
+    border-color:var(--brass-dark);
+  }
+
+  /* secundário — contorno */
+  .btn.ghost{
+    background:transparent;
+    color:var(--brass-dark);
+  }
+  .btn.ghost:hover{
+    background:var(--brass);
+    color:var(--paper);
+  }
+
+  .foot{
+    margin-top:34px;
+    font-family:'Cormorant',serif;
+    font-style:italic;
+    font-size:17px;
+    color:var(--ink-soft);
+  }
+
+  @media (max-width:420px){
+    .wrap{padding:48px 22px}
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">Nosso Casamento</p>
+
+    <h1 class="names">
+      <span class="n">Vanessa</span>
+      <span class="amp">&amp;</span>
+      <span class="n">Glauber</span>
+    </h1>
+
+    <div class="date">
+      <div class="seg"><span class="num">09</span><span class="lab">Dia</span></div>
+      <div class="seg"><span class="num">01</span><span class="lab">Jan</span></div>
+      <div class="seg"><span class="num">27</span><span class="lab">Ano</span></div>
+    </div>
+
+    <div class="rule"></div>
+
+    <nav class="actions">
+      <!-- TROCAR href="#" pela URL do site do casamento -->
+      <a class="btn ghost" href="#">Site do Casamento</a>
+
+      <!-- TROCAR href="#" pela URL de confirmação de presença -->
+      <a class="btn primary" href="#">Confirmar Presença</a>
+    </nav>
+
+    <p class="foot">Sábado</p>
+  </main>
+</body>
+</html>
